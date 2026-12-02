@@ -1,5 +1,5 @@
 # ============================================================================
-#  SITE SETTINGS — identity, contact channels, SEO
+#  SITE SETTINGS, identity, contact channels, SEO
 #  Profile: AI Cloud & Software Architect
 # ============================================================================
 #  This file controls HOW the site behaves.
@@ -15,7 +15,7 @@ identity:
   initials: "AF"
   # The role this site targets. Drives the page title and the SEO metadata.
   targetRole: "AI Cloud & Software Architect"
-  location: "San Diego, CA · Open to remote (US)"
+  location: ""
   # Photo lives in /public. Replace public/headshot.jpg with any square-ish
   # image (600x600px or larger) and this path keeps working.
   photo: "headshot.jpg"
@@ -74,7 +74,7 @@ contact:
     heading: "Text or call"
     blurb: "Fastest route. A text with the role and company gets a reply within the hour on weekdays."
     # Pre-filled body of the message when someone taps "Send a text".
-    prefilledText: "Hi Anosh — saw your site. We're hiring an AI Cloud/Software Architect and "
+    prefilledText: "Hi Anosh, saw your site. We're hiring an AI Cloud/Software Architect and "
 
   # Optional. Paste a Calendly / Cal.com / SavvyCal link and set enabled: true
   # to add a "Book an interview slot" button.
@@ -82,7 +82,7 @@ contact:
     enabled: false
     url: ""
     label: "Book a 30-minute call"
-    blurb: "Pick any open slot — no back-and-forth."
+    blurb: "Pick any open slot, no back-and-forth."
 
   # Response-time promise shown under the contact heading. "" hides it.
   responsePromise: "Typical reply time: under 4 hours on weekdays."
@@ -126,9 +126,9 @@ nav:
 # ---------------------------------------------------------------------------
 seo:
   siteUrl: ""
-  titleTemplate: "Anosh Fallah — AI Cloud & Software Architect"
+  titleTemplate: "Anosh Fallah, AI Cloud & Software Architect"
   description: >-
-    Anosh Fallah — AI Cloud & Software Architect with 18+ years designing multi-cloud AI and data architecture across AWS, Azure and GCP. Multi-region active-active systems, event-driven architecture, GenAI platform design, security and governance. 99.999% data consistency, 30% cost reduction.
+    Anosh Fallah, AI Cloud & Software Architect with 15+ years designing multi-cloud AI and data architecture across AWS, Azure and GCP. Multi-region active-active systems, event-driven architecture, GenAI platform design, security and governance. 99.999% data consistency, 30% cost reduction.
   # Fed into JSON-LD `knowsAbout` and the meta keywords tag. These are the
   # terms recruiters and sourcing tools actually search for.
   keywords:

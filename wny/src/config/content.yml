@@ -14,7 +14,6 @@
 # HERO, the first screen. This is what wins the 3-second scan.
 # ---------------------------------------------------------------------------
 hero:
-  availabilityBadge: "Open to Full-Stack Web Developer roles"
   eyebrow: "Full-Stack Web Developer · 15+ years"
   name: "Anosh Fallah"
   headline: "Full-stack web developer who ships the frontend and the API behind it."
@@ -28,10 +27,7 @@ hero:
     - { value: "99.99%", label: "Service uptime" }
     - { value: "15+ yrs", label: "Full-stack delivery" }
   primaryCta: { label: "Contact me", to: "/contact" }
-  secondaryCta: { label: "See the work", to: "#projects" }
-  quickFacts:
-    - "US work authorized"
-    - "AWS · Azure · GCP"
+  secondaryCta: { label: "Selected work", to: "#projects" }
   techMarquee:
     - "ReactJS"
     - "TypeScript"

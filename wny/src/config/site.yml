@@ -15,7 +15,7 @@ identity:
   initials: "AF"
   # The role this site targets. Drives the page title and the SEO metadata.
   targetRole: "Full-Stack Web Developer"
-  location: "Open to Full-Stack Web Developer roles"
+  location: ""
   # Photo lives in /public. Replace public/headshot.jpg with any square-ish
   # image (600x600px or larger) and this path keeps working.
   photo: "headshot.jpg"

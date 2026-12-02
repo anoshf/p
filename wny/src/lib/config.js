@@ -1,4 +1,4 @@
-import yaml from 'js-yaml'
+import * as yaml from 'js-yaml'
 
 // The three YAML files are pulled in as raw strings by Vite (`?raw`) and parsed
 // at module load. That keeps YAML as the single source of truth while still
