@@ -48,7 +48,7 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p _site
-          for folder in anj ptd pyj dcr wnx spx gaf npx; do
+          for folder in anj ptd pyj dcr wny spx gaf npx; do
             echo "::group::Building $folder"
             npm ci --prefix "$folder"
             npm run build --prefix "$folder"
