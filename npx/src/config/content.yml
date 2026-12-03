@@ -1,5 +1,5 @@
 # ============================================================================
-#  CONTENT — NODE.JS & BACKEND SOFTWARE DEVELOPER PROFILE
+#  CONTENT, NODE.JS & BACKEND SOFTWARE DEVELOPER PROFILE
 #  Every word on the site lives in this file.
 # ============================================================================
 #  Editing rules
@@ -11,29 +11,26 @@
 # ============================================================================
 
 # ---------------------------------------------------------------------------
-# HERO — the first screen. This is what wins the 3-second scan.
+# HERO, the first screen. This is what wins the 3-second scan.
 # ---------------------------------------------------------------------------
 hero:
-  availabilityBadge: "Open to Node.js / Backend Developer roles · remote or San Diego"
   eyebrow: "Node.js & Backend Developer · 15+ years"
   name: "Anosh Fallah"
-  headline: "Backend developer who ships production Node.js services — and six other languages."
+  headline: "Backend developer who ships production Node.js services, and six other languages."
   subheadline: >
     15+ years designing, building and optimizing scalable server-side systems, with Node.js and
     Express at the core: REST and GraphQL APIs, event-driven services and cloud infrastructure
     in Node.js, Python, Java, Go, C#, Ruby and PHP. Currently building backend services and
-    GenAI-enabled APIs at Intuit.
+    GenAI-enabled APIs at HealthAI.
   proofPoints:
     - { value: "93%", label: "Backend performance improvement" }
     - { value: "7", label: "Backend languages shipped in production" }
     - { value: "99.99%", label: "Service uptime" }
     - { value: "15+ yrs", label: "Backend & platform engineering" }
   primaryCta: { label: "Contact me", to: "/contact" }
-  secondaryCta: { label: "See the work", to: "#projects" }
+  secondaryCta: { label: "Selected work", to: "#projects" }
   quickFacts:
-    - "US work authorized"
     - "AWS · Azure · GCP"
-    - "Available now"
   techMarquee:
     - "Node.js"
     - "Express"
@@ -52,7 +49,7 @@ hero:
     - "AWS Lambda"
 
 # ---------------------------------------------------------------------------
-# POSITIONING — the "why this person for this exact role" argument.
+# POSITIONING, the "why this person for this exact role" argument.
 # ---------------------------------------------------------------------------
 positioning:
   heading: "Why I'm a fit for Node.js & backend development work"
@@ -63,8 +60,8 @@ positioning:
   pillars:
     - title: "Node.js/Express as the daily driver, six more languages on call"
       body: >
-        Production Node.js/Express services at Intuit, ADP and Disney ABC — REST and GraphQL
-        APIs, event-driven microservices, serverless Lambda functions — plus Python
+        Production Node.js/Express services at HealthAI, ADP and Disney ABC, REST and GraphQL
+        APIs, event-driven microservices, serverless Lambda functions, plus Python
         (FastAPI/Django), Java (Spring Boot), Go, C# (ASP.NET), Ruby (Rails) and PHP (Laravel)
         when the job calls for them.
       tags: ["Node.js", "Express", "Python", "Java", "Go", "C#", "Ruby", "PHP", "GraphQL"]
@@ -72,7 +69,7 @@ positioning:
     - title: "Performance and reliability work with numbers attached"
       body: >
         93% backend performance improvement through caching and database optimization at
-        Medtronic. 35% data performance gain migrating REST to GraphQL at Intuit. 45% lower API
+        Medtronic. 35% data performance gain migrating REST to GraphQL at HealthAI. 45% lower API
         latency through a microservices migration at ADP. I profile before I optimize and
         measure after.
       tags: ["Caching", "Query tuning", "Profiling", "Redis", "PostgreSQL", "Observability"]
@@ -85,7 +82,7 @@ positioning:
       tags: ["AWS", "Kubernetes", "Terraform", "Docker", "CI/CD", "Serverless"]
 
 # ---------------------------------------------------------------------------
-# HIGHLIGHTS — quantified outcomes.
+# HIGHLIGHTS, quantified outcomes.
 # ---------------------------------------------------------------------------
 highlights:
   heading: "Measured outcomes"
@@ -96,13 +93,13 @@ highlights:
       detail: "Caching and database optimization (Redis/PostgreSQL) on a Medtronic patient data platform."
     - value: "35%"
       label: "Data performance improvement"
-      detail: "REST-to-GraphQL migration for internal engineering tools at Intuit."
+      detail: "REST-to-GraphQL migration for internal engineering tools at HealthAI."
     - value: "45%"
       label: "API latency reduction"
       detail: "Monolith-to-microservices migration on AWS at ADP."
     - value: "99.99%"
       label: "Service uptime"
-      detail: "Serverless deployments on AWS Lambda and API Gateway at Intuit."
+      detail: "Serverless deployments on AWS Lambda and API Gateway at HealthAI."
     - value: "99.999%"
       label: "Data consistency"
       detail: "High-throughput Kafka event platform with disaster recovery at ADP."
@@ -111,7 +108,7 @@ highlights:
       detail: "Apple Wallet APIs built with Python, FastAPI and autoscaling at Disney ABC."
 
 # ---------------------------------------------------------------------------
-# SKILLS — this section carries most of the ATS keyword weight.
+# SKILLS, this section carries most of the ATS keyword weight.
 # ---------------------------------------------------------------------------
 skills:
   heading: "Technical skills"
@@ -121,7 +118,7 @@ skills:
   groups:
     - name: "Backend & API development"
       primary: true
-      note: "Node.js plus six more languages, all shipped in production — not a resume list."
+      note: "Node.js plus six more languages, all shipped in production, not a resume list."
       items:
         - "Node.js (Express)"
         - "npm / Node tooling"
@@ -237,15 +234,15 @@ skills:
         - "Compliance & PHI handling"
 
 # ---------------------------------------------------------------------------
-# EXPERIENCE — reverse chronological. Outcome first, mechanism second.
+# EXPERIENCE, reverse chronological. Outcome first, mechanism second.
 # ---------------------------------------------------------------------------
 experience:
   heading: "Experience"
   subheading: "15+ years across fintech, medtech, payroll, media and live entertainment."
   roles:
-    - company: "Intuit"
+    - company: "HealthAI"
       title: "Senior Backend Engineer (Node.js/Python/AWS)"
-      period: "Oct 2024 – Present"
+      period: "01/2024 to Present"
       summary: >
         Designing scalable Node.js and Python backend services, migrating REST to GraphQL, and
         building the serverless infrastructure and CI/CD behind them.
@@ -266,7 +263,7 @@ experience:
 
     - company: "Medtronic"
       title: "Senior Backend Developer (Python/Azure)"
-      period: "Jan 2021 – Sep 2024"
+      period: "01/2021 to 12/2023"
       summary: >
         Built backend systems and secure APIs for regulated patient-data platforms, cutting
         backend performance issues with caching and database optimization.
@@ -288,7 +285,7 @@ experience:
 
     - company: "ADP"
       title: "Lead Full-Stack Developer / Architect (Kafka/AWS)"
-      period: "Dec 2017 – Dec 2020"
+      period: "12/2017 to 12/2020"
       summary: >
         Designed a high-throughput Kafka data platform and led the microservices migration that
         cut payroll API latency 45%.
@@ -306,9 +303,9 @@ experience:
          "GraphQL", "Oracle", "MySQL", "MongoDB", "Docker", "Kubernetes", "Terraform",
          "CloudFormation", "Databricks", "Redis", "New Relic", "OpenID", "SAML"]
 
-    - company: "Disney ABC"
+    - company: "ABC News / Disney"
       title: "Senior Full-Stack Developer / Architect (AWS, React, Distributed Systems)"
-      period: "Jul 2016 – Dec 2017"
+      period: "04/2012 to 12/2017"
       summary: >
         Built high-performance Apple Wallet APIs and multi-region backend services, with
         enterprise authentication and Kafka-based event pipelines.
@@ -325,52 +322,14 @@ experience:
          "Aurora", "Cassandra", "MongoDB", "Docker", "Kubernetes", "Terraform", "CloudFormation",
          "ELK", "New Relic", "JMeter", "Bash"]
 
-    - company: "Live Nation / Ticketmaster"
-      title: "Senior Full-Stack Developer / Architect (AWS, Python)"
-      period: "Sep 2014 – Apr 2016"
-      summary: >
-        Improved presale and on-sale system performance 10x, and standardized API error
-        handling across dockerized AWS microservices.
-      bullets:
-        - "Improved presale and on-sale system performance by 10x, reducing processing time from hours to minutes"
-        - "Optimized Java JARs with caching, timeout handling, and detailed application logging"
-        - "Designed dockerized EC2 microservices using AWS CloudFormation, ALB, S3, RDS, and centralized logging"
-        - "Standardized API error handling using proper HTTP status codes and structured JSON responses"
-        - "Built Shell and Python automation scripts to simulate and compare API behavior across environments"
-        - "Reverse engineered undocumented applications and libraries, producing clear technical documentation"
-        - "Implemented monitoring and alerting using Servlet logging, Sumo Logic, New Relic, and Amazon CloudWatch"
-        - "Automated infrastructure and deployments using Chef, Puppet, and Knife"
-      stack:
-        ["Python", "Java", "Spring Boot", "Go", "TypeScript", "React", "Angular", "Vue",
-         "JavaScript ES6+", "AWS", "CloudFormation", "EC2", "ECS", "EKS", "S3", "RDS",
-         "Oracle", "Aurora", "Docker", "Kubernetes", "Terraform", "Sumo Logic", "New Relic",
-         "CloudWatch", "Chef", "Puppet", "Bash"]
-
-    - company: "Disney Parks & Resorts"
-      title: "Web Developer"
-      period: "Jan 2010 – Apr 2016"
-      summary: >
-        Owned the Disney World and Disneyland ticketing verticals end to end, with test-driven
-        development and automated regression coverage.
-      bullets:
-        - "Owned Disney World / Disneyland ticketing verticals, building new functionality from requirements to release"
-        - "Owned the entire web-ticketing flow: login, main page, ticket validation, assignment, confirmation, and service calls"
-        - "Created new API service calls and modules processing frontend validation via AJAX / JSON"
-        - "Created JUnit/Mockito tests for each requirement and Selenium tests simulating the full application flow"
-        - "Code reviewed peers and suggested refinements to improve readability and performance"
-      stack:
-        ["Python", "Spring Boot", "JPA", "MySQL", "RDS", "Microservices", "ECS", "Docker",
-         "CloudWatch", "CloudFormation", "S3", "JavaScript", "PHP", "Java", "HTML", "CSS",
-         "TDD", "Selenium", "JUnit"]
-
 # ---------------------------------------------------------------------------
-# PROJECTS — real sites and systems, screenshotted from production.
+# PROJECTS, real sites and systems, screenshotted from production.
 # ---------------------------------------------------------------------------
 projects:
   heading: "Selected work"
-  subheading: "Backend systems and live sites I built or led — the API, the data layer, and what shipped."
+  subheading: "Backend systems and live sites I built or led, the API, the data layer, and what shipped."
   items:
-    - title: "Stock Movers Predictor — market screener dashboard"
+    - title: "Stock Movers Predictor, market screener dashboard"
       org: "Personal project · live"
       slug: "stock-movers-predictor"
       image: "projects/stock-predictor.jpg"
@@ -384,18 +343,17 @@ projects:
         volume, momentum, sector) into a confidence-ranked prediction, served through a REST
         API to a React data-grid frontend with live filtering, sorting, and theming.
       outcome: >
-        A working end-to-end screener — ingestion, scoring API, and an interactive dashboard —
-        refreshing ranked gainer/loser predictions with confidence scores in real time.
+        A working end-to-end screener, ingestion, scoring API, and an interactive dashboard, refreshing ranked gainer/loser predictions with confidence scores in real time.
       tags: ["Python", "REST API", "React", "Data visualization", "Market data"]
       images:
         - src: "projects/stock-predictor-dark.jpg"
           alt: "Stock Movers Predictor dashboard, dark Nord theme, gainers table with confidence scores"
-          caption: "Gainers view — dark theme, filterable by min price and volume, sortable columns."
+          caption: "Gainers view, dark theme, filterable by min price and volume, sortable columns."
         - src: "projects/stock-predictor-light.jpg"
           alt: "Stock Predictor dashboard, light theme, predicted move and confidence columns"
           caption: "Light theme variant with predicted move %, confidence, and 5-day momentum."
 
-    - title: "Taheri Exchange — currency trading platform"
+    - title: "Taheri Exchange, currency trading platform"
       org: "Client site · live"
       url: "https://taheriexchange.com/"
       image: "projects/currency-exchange.jpg"
@@ -426,7 +384,7 @@ projects:
         page load time in a regulated healthcare workflow.
       tags: ["Python", "FastAPI", "Redis", "GraphQL", "Healthcare", "PHI compliance"]
 
-    - title: "Live Nation / Ticketmaster — presale, e-tickets & Apple Wallet"
+    - title: "Live Nation / Ticketmaster, presale, e-tickets & Apple Wallet"
       org: "Live Nation / Ticketmaster"
       tagline: "High-throughput ticketing backend and mobile e-ticket flow for millions of fans."
       problem: >
@@ -436,11 +394,11 @@ projects:
         Built dockerized, auto-scaling AWS microservices for seat reservation and e-ticket
         generation, with the Apple Wallet pass-generation APIs behind them in Python and Java.
       outcome: >
-        10x throughput — hours reduced to minutes — and an Apple Wallet ticketing backend still
+        10x throughput, hours reduced to minutes, and an Apple Wallet ticketing backend still
         used by millions of fans today.
       tags: ["Python", "Java", "AWS", "Apple Wallet", "Autoscaling", "Microservices"]
 
-    - title: "Disney Parks & Resorts — ticketing, MagicBand & guest profile"
+    - title: "Disney Parks & Resorts, ticketing, MagicBand & guest profile"
       org: "Disney Parks & Resorts"
       tagline: "End-to-end park-goer backend: login, will-call tickets, MagicBand assignment."
       problem: >
@@ -454,8 +412,8 @@ projects:
         and Disneyland, with automated tests guarding every release.
       tags: ["Java", "Spring Boot", "Python", "PHP", "MySQL", "Selenium"]
 
-    - title: "Intuit — Credit Karma AI risk estimator integration"
-      org: "Intuit"
+    - title: "HealthAI, Credit Karma AI risk estimator integration"
+      org: "HealthAI"
       tagline: "GraphQL and GenAI-enabled backend capabilities for internal engineering tools."
       problem: >
         Engineering teams needed real-time visibility into REST endpoint events and risk
@@ -470,7 +428,7 @@ projects:
         secure internal Slack integration adopted by the engineering team.
       tags: ["GraphQL", "Node.js", "Python", "AWS Lambda", "GenAI"]
 
-    - title: "Dr. K Plastic Surgery — practice marketing site"
+    - title: "Dr. K Plastic Surgery, practice marketing site"
       org: "Client site · live"
       url: "https://www.drkplasticsurgery.com/"
       image: "projects/drk-plastic-surgery.jpg"
@@ -487,7 +445,7 @@ projects:
         Hills practice.
       tags: ["PHP", "Responsive design", "SEO", "Performance"]
 
-    - title: "Little Italy Pizza — restaurant ordering site"
+    - title: "Little Italy Pizza, restaurant ordering site"
       org: "Client site · live"
       url: "https://www.littleitalypizzany.com/"
       image: "projects/little-italy-pizza.jpg"
@@ -504,7 +462,7 @@ projects:
         one page.
       tags: ["PHP", "Responsive design", "Conversion design"]
 
-    - title: "Dwellco Homes — custom home builder site"
+    - title: "Dwellco Homes, custom home builder site"
       org: "Client site · live"
       url: "https://dwellcohomes.com/"
       image: "projects/dwellco-homes.jpg"
@@ -522,44 +480,44 @@ projects:
       tags: ["PHP", "Responsive design", "Portfolio/gallery"]
 
 # ---------------------------------------------------------------------------
-# RECOMMENDATIONS — verbatim quotes from LinkedIn.
+# RECOMMENDATIONS, verbatim quotes from LinkedIn.
 # ---------------------------------------------------------------------------
 recommendations:
   heading: "What colleagues say"
   subheading: >
-    Fifteen recommendations from managers, peers and clients across Intuit, Disney, ADP,
-    Ticketmaster and Ganz — several speaking directly to code quality and design.
+    Fifteen recommendations from managers, peers and clients across HealthAI, Disney, ADP,
+    Ticketmaster and Ganz, several speaking directly to code quality and design.
   footnote: "All recommendations are reproduced verbatim."
   items:
     - name: "Bash Kadri"
       title: "Senior Software Engineer (Python, Gen AI, APIs)"
-      relationship: "Worked with Anosh on the same team at Intuit · July 2025"
+      relationship: "Worked with Anosh on the same team at HealthAI · July 2025"
       featured: true
-      quote: "I had the pleasure of starting at Intuit alongside Anosh, and we were both assigned to the same initial project. Throughout this time, Anosh demonstrated strong technical expertise and was always willing to share his knowledge, especially when it came to AWS, coding and deployment questions. He was consistently approachable and helpful, no matter how busy he was. Anosh's collaborative spirit and technical proficiency make him a valuable asset to any team, and I highly recommend him."
+      quote: "I had the pleasure of starting at HealthAI alongside Anosh, and we were both assigned to the same initial project. Throughout this time, Anosh demonstrated strong technical expertise and was always willing to share his knowledge, especially when it came to AWS, coding and deployment questions. He was consistently approachable and helpful, no matter how busy he was. Anosh's collaborative spirit and technical proficiency make him a valuable asset to any team, and I highly recommend him."
 
     - name: "Eddie Rodriguez"
-      title: "Manager, Software Engineering — Disney Streaming/Hulu"
+      title: "Manager, Software Engineering, Disney Streaming/Hulu"
       relationship: "Worked with Anosh at Disney ABC · July 2025"
       featured: true
       quote: "I had the pleasure of working with Anosh at Disney ABC, where he consistently impressed me with his breath of knowledge and his work ethic. Anosh is a team player, always ready to lend a hand and support colleagues. He picks up new concepts incredibly fast and consistently delivered high-quality code and solutions to interesting problems. Any team would be lucky to have Anosh."
 
     - name: "Justin Pham"
-      title: "Senior Manager, Decision Rules PMCS — RBC"
+      title: "Senior Manager, Decision Rules PMCS, RBC"
       relationship: "Worked with Anosh on the same team at Ganz · November 2011"
       quote: "I had worked with Anosh as senior software developer on many projects at Ganz. He demonstrated excellent software design and coding skills, an eargeness to quickly learn and apply new methologies, frameworks and progamming languages. Anosh is an invaluable team player who is very knowledgable, creative and supportive. I would love working with Anosh again."
 
     - name: "Shiyin He"
       title: "Software Engineer"
       relationship: "Anosh was senior to Shiyin · July 2025"
-      quote: "During our time together, Anosh served as a technical lead on our Billing and Payment Modernization initiative — one of the most critical internal system overhauls in recent years. Anosh consistently demonstrated exceptional technical acumen and leadership. He was instrumental in designing and developing robust Java backend systems using Spring RESTful APIs, Hibernate, Oracle, and Kafka. His ability to architect solutions based on Spring MVC principles and leverage Spring IoC for managing dependencies was pivotal in establishing a clean, scalable, and maintainable codebase. Beyond his technical contributions, Anosh led by example — conducting requirements analysis, overseeing code and test walkthroughs, and collaborating across teams with clarity and purpose. His deep involvement throughout the software development lifecycle, from requirement gathering through development and deployment, ensured that the project met both its technical and business goals. What stood out most was Anosh's ability to translate complex technical challenges into structured, thoughtful solutions, all while supporting and mentoring team members. He has a rare balance of hands-on engineering skills and leadership maturity, making him a key asset in any high-performing team. I highly recommend Anosh for any role that requires strong technical leadership, reliability, and collaborative spirit."
+      quote: "During our time together, Anosh served as a technical lead on our Billing and Payment Modernization initiative, one of the most critical internal system overhauls in recent years. Anosh consistently demonstrated exceptional technical acumen and leadership. He was instrumental in designing and developing robust Java backend systems using Spring RESTful APIs, Hibernate, Oracle, and Kafka. His ability to architect solutions based on Spring MVC principles and leverage Spring IoC for managing dependencies was pivotal in establishing a clean, scalable, and maintainable codebase. Beyond his technical contributions, Anosh led by example, conducting requirements analysis, overseeing code and test walkthroughs, and collaborating across teams with clarity and purpose. His deep involvement throughout the software development lifecycle, from requirement gathering through development and deployment, ensured that the project met both its technical and business goals. What stood out most was Anosh's ability to translate complex technical challenges into structured, thoughtful solutions, all while supporting and mentoring team members. He has a rare balance of hands-on engineering skills and leadership maturity, making him a key asset in any high-performing team. I highly recommend Anosh for any role that requires strong technical leadership, reliability, and collaborative spirit."
 
     - name: "Peter Halferty"
-      title: "Senior Portal Developer — York University"
+      title: "Senior Portal Developer, York University"
       relationship: "Worked with Anosh on the same team · May 2012"
       quote: "Anosh is a talented developer with an excellent focus on detail and ensuring the problem is properly understood."
 
     - name: "Grant Cahill"
-      title: "Director of Product — Activision"
+      title: "Director of Product, Activision"
       relationship: "Worked with Anosh on the same team · October 2018"
       quote: "Anosh is a talented engineer who is always willing to put in the extra effort to make things happen. When challenging problems arise, Anosh is able to look at that problem and come up with a creative solution when it appears there is no solution available. In fact, I can recall specific instances when I needed Anosh to develop and execute a unique solution to onboard users to our application that had never been done before at Disney and Anosh provided a solution that was immediately put into service. Additionally, Anosh is able to adapt to the needs of the team and provide support and direction as needed. It is this flexibility and ability to adapt that makes Anosh an extremely valuable developer on any team. Building on this flexibility, due to Anosh's calm and inviting demeanor, I could always rely on Anosh to help onboard new developers and trust that they would get up to speed quickly. I highly recommend Anosh for future technical leadership roles and look forward to crossing paths with him again in the future."
 
@@ -569,7 +527,7 @@ recommendations:
       quote: "I had the opportunity to work closely with Anosh on several key projects at Disney, where he served as the main technical lead. Anosh was actively involved in our daily scrums and played a pivotal role in leading the software development efforts, some of which he seamlessly handed off to me for further implementation. He consistently demonstrated strong technical expertise and was a pleasure to work with. Anosh regularly proposed meaningful improvements and collaborated effectively with QA, DevOps, and the architecture teams to ensure smooth project delivery. He's a quick learner, a true team player, and someone who brings a collaborative spirit to every project. I highly recommend Anosh for any role that requires technical leadership and cross-functional teamwork."
 
     - name: "Colin Gray"
-      title: "Director, AI & Foundations Engineering — Disney Ad Platforms"
+      title: "Director, AI & Foundations Engineering, Disney Ad Platforms"
       relationship: "Managed Anosh directly at Disney ABC · June 2025"
       quote: "I had the opportunity to manage Anosh during our time at Disney ABC, where he was a strong contributor to several key projects. He consistently brought a thoughtful, solutions-oriented approach and played an important role on the team. Anosh is a capable full-stack engineer with a solid technical foundation and a collaborative mindset. I appreciated his work ethic and would be happy to work with him again in the future."
 
@@ -579,7 +537,7 @@ recommendations:
       quote: "Anosh was one of the most dedicated professionals through his work at Ganz. Anosh was fantastic to work with. He is an efficient, ambitious and careful strategist. He is an experienced, detail oriented employee with lots of knowledge in his field."
 
     - name: "Bogdan Zinko"
-      title: "Senior eLearning Developer — GP Canada Co."
+      title: "Senior eLearning Developer, GP Canada Co."
       relationship: "Worked with Anosh at Ganz · November 2012"
       quote: "Anosh was one of the most dedicated developers while at Ganz. Working with him was great, he is an efficient, well informed, experienced developer."
 
@@ -624,7 +582,7 @@ credentials:
       year: ""
   certifications:
     - name: "Node.js & multi-language backend development"
-      issuer: "Node.js, Python, Java, Go, C#, Ruby, PHP — REST & GraphQL"
+      issuer: "Node.js, Python, Java, Go, C#, Ruby, PHP, REST & GraphQL"
     - name: "Messaging & data pipelines"
       issuer: "Kafka, RabbitMQ, Spark, Airflow, Snowflake, Databricks"
     - name: "GenAI application integration"
