@@ -96,15 +96,7 @@ export default function Header({ themeProps }) {
                 </a>
               </li>
             ))}
-            <li>
-              <Link to="/contact" onClick={() => setMenuOpen(false)}>
-                Contact
-              </Link>
-            </li>
           </ul>
-          <Link to="/contact" className="btn btn--lg btn--block" onClick={() => setMenuOpen(false)}>
-            Contact me
-          </Link>
         </div>
       )}
     </header>
