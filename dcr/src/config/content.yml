@@ -1,5 +1,5 @@
 # ============================================================================
-#  CONTENT — AI DATA ENGINEER PROFILE
+#  CONTENT, AI DATA ENGINEER PROFILE
 #  Every word on the site lives in this file.
 # ============================================================================
 #  Editing rules
@@ -11,30 +11,27 @@
 # ============================================================================
 
 # ---------------------------------------------------------------------------
-# HERO — the first screen. This is what wins the 3-second scan.
+# HERO, the first screen. This is what wins the 3-second scan.
 # Keep the headline under ~70 characters and every proof label under ~28.
 # ---------------------------------------------------------------------------
 hero:
-  availabilityBadge: "Open to AI Data Engineer roles · remote or San Diego"
-  eyebrow: "AI Data Engineer · 18+ years"
+  eyebrow: "AI Data Engineer · 15+ years"
   name: "Anosh Fallah"
   headline: "I build the data pipelines that make AI systems trustworthy in production."
   subheadline: >
-    Senior data engineer with 18+ years shipping batch and streaming pipelines, RAG and
+    Senior data engineer with 15+ years shipping batch and streaming pipelines, RAG and
     LLM data workflows, and the quality controls that keep them honest. Currently building
-    GenAI-enabled data and backend services at Intuit; previously Medtronic, ADP, Disney and
+    GenAI-enabled data and backend services at HealthAI; previously Medtronic, ADP, Disney and
     Ticketmaster.
   proofPoints:
-    - { value: "18+ yrs", label: "Production data engineering" }
+    - { value: "15+ yrs", label: "Production data engineering" }
     - { value: "99.999%", label: "Data consistency, Kafka platform" }
     - { value: "Sub-100ms", label: "Global search latency delivered" }
     - { value: "10x", label: "Pipeline throughput improvement" }
   primaryCta: { label: "Contact me", to: "/contact" }
-  secondaryCta: { label: "See the work", to: "#projects" }
+  secondaryCta: { label: "Selected work", to: "#projects" }
   quickFacts:
-    - "US work authorized"
     - "AWS · Azure · GCP"
-    - "Available now"
   techMarquee:
     - "Python"
     - "SQL"
@@ -54,7 +51,7 @@ hero:
     - "Redshift"
 
 # ---------------------------------------------------------------------------
-# POSITIONING — the "why this person for this exact role" argument.
+# POSITIONING, the "why this person for this exact role" argument.
 # ---------------------------------------------------------------------------
 positioning:
   heading: "Why I'm a fit for AI data engineering"
@@ -65,8 +62,8 @@ positioning:
     - title: "AI-ready data, not just clean data"
       body: >
         I build the ingestion, chunking, embedding and retrieval paths that GenAI systems
-        actually depend on — plus the batch and streaming pipelines feeding ML training and
-        BI underneath them. At Intuit that means connecting LLM workflows to production data
+        actually depend on, plus the batch and streaming pipelines feeding ML training and
+        BI underneath them. At HealthAI that means connecting LLM workflows to production data
         access and secure application flows.
       tags: ["RAG pipelines", "Vector databases", "Embeddings", "LangChain", "Semantic caching"]
 
@@ -86,7 +83,7 @@ positioning:
       tags: ["Kafka", "Streaming", "Query tuning", "Cost optimization", "Terraform"]
 
 # ---------------------------------------------------------------------------
-# HIGHLIGHTS — quantified outcomes. Only numbers defensible in an interview.
+# HIGHLIGHTS, quantified outcomes. Only numbers defensible in an interview.
 # ---------------------------------------------------------------------------
 highlights:
   heading: "Measured outcomes"
@@ -112,7 +109,7 @@ highlights:
       detail: "Multi-region, multi-CDN newsroom collaboration platform at Disney ABC."
 
 # ---------------------------------------------------------------------------
-# SKILLS — this section carries most of the ATS keyword weight.
+# SKILLS, this section carries most of the ATS keyword weight.
 # Groups are ordered by what matters to THIS role. `primary: true` promotes one.
 # ---------------------------------------------------------------------------
 skills:
@@ -249,18 +246,17 @@ skills:
         - "ReactJS"
 
 # ---------------------------------------------------------------------------
-# EXPERIENCE — reverse chronological. Outcome first, mechanism second.
+# EXPERIENCE, reverse chronological. Outcome first, mechanism second.
 # ---------------------------------------------------------------------------
 experience:
   heading: "Experience"
-  subheading: "18+ years across fintech, medtech, payroll, media and live entertainment."
+  subheading: "15+ years across fintech, medtech, payroll, media and live entertainment."
   roles:
-    - company: "Intuit"
+    - company: "HealthAI"
       title: "AI Data Engineer & Platform Engineer"
-      period: "Jan 2023 – Present"
+      period: "01/2024 to Present"
       summary: >
-        Building GenAI-enabled backend capabilities and the data workflows behind them —
-        connecting LLM workflows to production services, data access and secure application flows.
+        Building GenAI-enabled backend capabilities and the data workflows behind them, connecting LLM workflows to production services, data access and secure application flows.
       bullets:
         - "Built GenAI-enabled backend capabilities and APIs connecting LLM workflows with production services, data access, and secure application flows"
         - "Built production Python services and data workflows supporting reliable ingestion, transformation, APIs, and downstream consumers"
@@ -277,8 +273,8 @@ experience:
          "OpenAI API", "Secrets Manager", "structured logging", "metrics", "alerting", "runbooks"]
 
     - company: "Medtronic"
-      title: "Senior Data Engineer — Streaming & Feature Pipelines (Python, Spark)"
-      period: "Jan 2021 – Dec 2022"
+      title: "Senior Data Engineer, Streaming & Feature Pipelines (Python, Spark)"
+      period: "01/2021 to 12/2023"
       summary: >
         Architected clinical analytics pipelines combining batch and streaming data to deliver
         trusted datasets for ML, BI and operational reporting, under strict privacy controls.
@@ -300,7 +296,7 @@ experience:
 
     - company: "ADP"
       title: "Lead Full-Stack Developer / Architect (Kafka, AWS)"
-      period: "Dec 2017 – Dec 2020"
+      period: "12/2017 to 12/2020"
       summary: >
         Designed a high-throughput Kafka platform for enterprise financial events and led the
         migration of monolithic payroll capabilities to microservices on AWS.
@@ -319,9 +315,9 @@ experience:
          "GraphQL", "Oracle", "MySQL", "MongoDB", "Redis", "TypeScript", "Java", "Spring Boot",
          "React", "Node.js", "New Relic", "OpenID", "SAML"]
 
-    - company: "Disney ABC"
+    - company: "ABC News / Disney"
       title: "Senior Full-Stack Developer / Architect (AWS, Distributed Systems)"
-      period: "Jul 2016 – Dec 2017"
+      period: "04/2012 to 12/2017"
       summary: >
         Architected a highly available, multi-region AWS collaboration platform for global
         newsrooms delivering real-time content at sub-100ms search latency via multi-CDN delivery.
@@ -338,44 +334,8 @@ experience:
          "Aurora", "Cassandra", "Kafka", "MongoDB", "Docker", "Kubernetes", "Terraform",
          "CloudFormation", "ELK", "New Relic", "JMeter", "Bash", "SAML2", "OAuth2"]
 
-    - company: "Live Nation / Ticketmaster"
-      title: "Senior Full-Stack Developer / Architect (AWS, Python)"
-      period: "Sep 2014 – Apr 2016"
-      summary: >
-        Built a globally scalable cloud platform converting physical tickets into secure Apple
-        Wallet passes, enabling mobile venue entry at high volume for millions of fans worldwide.
-      bullets:
-        - "Improved presale and on-sale system performance by 10x, reducing processing time from hours to minutes"
-        - "Designed dockerized EC2 microservices using AWS CloudFormation, ALB, S3, RDS, and centralized logging"
-        - "Implemented monitoring and alerting using Sumo Logic, New Relic, and Amazon CloudWatch"
-        - "Built Shell and Python automation scripts to simulate and compare API behavior across environments"
-        - "Optimized Java JARs with caching, timeout handling, and detailed application logging"
-        - "Standardized API error handling using proper HTTP status codes and structured JSON responses"
-        - "Reverse engineered undocumented applications and libraries, producing clear technical documentation"
-        - "Recognized by senior leadership for fast issue resolution and preventing business disruptions"
-      stack:
-        ["Python", "Java", "Spring Boot", "Go", "TypeScript", "ReactJS", "Angular", "Vue",
-         "RDS", "Oracle", "Aurora", "S3", "ECS", "EKS", "Docker", "Kubernetes", "Terraform",
-         "CloudFormation", "Sumo Logic", "New Relic", "CloudWatch", "Chef", "Puppet"]
-
-    - company: "Disney Parks & Resorts"
-      title: "Full-Stack Web Developer"
-      period: "Aug 2013 – Aug 2014"
-      summary: >
-        Owned the Disney World and Disneyland ticketing verticals end to end, from requirements
-        through release.
-      bullets:
-        - "Owned Disney World / Disneyland ticketing verticals, building new functionality from requirements to release"
-        - "Owned the entire web-ticketing flow: login, main page, ticket validation, assignment, confirmation, and service calls"
-        - "Created new API service calls and modules processing frontend validation via AJAX / JSON"
-        - "Code reviewed peers and participated in three-amigos sessions before project initiation"
-        - "Supervised and mentored co-workers, assigning priority tasks per the project plan"
-      stack:
-        ["Java", "Spring Boot", "Python", "PHP", "Node.js", "JavaScript", "AngularJS", "Oracle",
-         "MySQL", "JMeter", "Bash", "TDD", "JUnit", "Selenium", "AssertJ"]
-
 # ---------------------------------------------------------------------------
-# PROJECTS — case studies. Problem → approach → outcome is deliberate:
+# PROJECTS, case studies. Problem → approach → outcome is deliberate:
 # it is the structure interviewers are trained to listen for.
 # ---------------------------------------------------------------------------
 projects:
@@ -383,7 +343,7 @@ projects:
   subheading: "Six systems, the problem each one solved, and what changed as a result."
   items:
     - title: "GenAI data and backend services"
-      org: "Intuit"
+      org: "HealthAI"
       tagline: "Connecting LLM workflows to real production data, safely."
       problem: >
         LLM workflows needed access to production data and services without weakening security
@@ -400,7 +360,7 @@ projects:
 
     - title: "Clinical analytics pipeline platform"
       org: "Medtronic"
-      tagline: "Trusted datasets for ML, BI and operational reporting — under PHI constraints."
+      tagline: "Trusted datasets for ML, BI and operational reporting, under PHI constraints."
       problem: >
         Clinical analytics depended on data arriving from batch and streaming sources with
         inconsistent quality, while privacy rules constrained how any of it could be logged or accessed.
@@ -457,7 +417,7 @@ projects:
         centralized logging and monitoring via Sumo Logic, New Relic and CloudWatch.
       outcome: >
         Mobile venue entry at high volume for millions of fans worldwide, with presale and
-        on-sale performance improved 10x — hours reduced to minutes.
+        on-sale performance improved 10x, hours reduced to minutes.
       tags: ["Apple Wallet", "AWS", "Docker", "CloudFormation", "Performance", "Monitoring"]
 
     - title: "Automated L2 incident workflows"
@@ -473,21 +433,21 @@ projects:
       tags: ["Python", "ServiceNow", "Automation", "Incident response", "Observability"]
 
 # ---------------------------------------------------------------------------
-# RECOMMENDATIONS — verbatim quotes from LinkedIn.
+# RECOMMENDATIONS, verbatim quotes from LinkedIn.
 # `featured: true` pins a quote to the top of the section.
 # ---------------------------------------------------------------------------
 recommendations:
   heading: "What colleagues say"
   subheading: >
-    Fifteen recommendations from managers, peers and clients across Intuit, Disney, ADP,
+    Fifteen recommendations from managers, peers and clients across HealthAI, Disney, ADP,
     Ticketmaster and Ganz.
   footnote: "All recommendations are reproduced verbatim."
   items:
     - name: "Bash Kadri"
       title: "Senior Software Engineer (Python, Gen AI, APIs)"
-      relationship: "Worked with Anosh on the same team at Intuit · July 2025"
+      relationship: "Worked with Anosh on the same team at HealthAI · July 2025"
       featured: true
-      quote: "I had the pleasure of starting at Intuit alongside Anosh, and we were both assigned to the same initial project. Throughout this time, Anosh demonstrated strong technical expertise and was always willing to share his knowledge, especially when it came to AWS, coding and deployment questions. He was consistently approachable and helpful, no matter how busy he was. Anosh's collaborative spirit and technical proficiency make him a valuable asset to any team, and I highly recommend him."
+      quote: "I had the pleasure of starting at HealthAI alongside Anosh, and we were both assigned to the same initial project. Throughout this time, Anosh demonstrated strong technical expertise and was always willing to share his knowledge, especially when it came to AWS, coding and deployment questions. He was consistently approachable and helpful, no matter how busy he was. Anosh's collaborative spirit and technical proficiency make him a valuable asset to any team, and I highly recommend him."
 
     - name: "Ed Presz"
       title: "Enterprise Data Executive"
@@ -498,10 +458,10 @@ recommendations:
     - name: "Shiyin He"
       title: "Software Engineer"
       relationship: "Anosh was senior to Shiyin · July 2025"
-      quote: "During our time together, Anosh served as a technical lead on our Billing and Payment Modernization initiative — one of the most critical internal system overhauls in recent years. Anosh consistently demonstrated exceptional technical acumen and leadership. He was instrumental in designing and developing robust Java backend systems using Spring RESTful APIs, Hibernate, Oracle, and Kafka. His ability to architect solutions based on Spring MVC principles and leverage Spring IoC for managing dependencies was pivotal in establishing a clean, scalable, and maintainable codebase. Beyond his technical contributions, Anosh led by example — conducting requirements analysis, overseeing code and test walkthroughs, and collaborating across teams with clarity and purpose. His deep involvement throughout the software development lifecycle, from requirement gathering through development and deployment, ensured that the project met both its technical and business goals. What stood out most was Anosh's ability to translate complex technical challenges into structured, thoughtful solutions, all while supporting and mentoring team members. He has a rare balance of hands-on engineering skills and leadership maturity, making him a key asset in any high-performing team. I highly recommend Anosh for any role that requires strong technical leadership, reliability, and collaborative spirit."
+      quote: "During our time together, Anosh served as a technical lead on our Billing and Payment Modernization initiative, one of the most critical internal system overhauls in recent years. Anosh consistently demonstrated exceptional technical acumen and leadership. He was instrumental in designing and developing robust Java backend systems using Spring RESTful APIs, Hibernate, Oracle, and Kafka. His ability to architect solutions based on Spring MVC principles and leverage Spring IoC for managing dependencies was pivotal in establishing a clean, scalable, and maintainable codebase. Beyond his technical contributions, Anosh led by example, conducting requirements analysis, overseeing code and test walkthroughs, and collaborating across teams with clarity and purpose. His deep involvement throughout the software development lifecycle, from requirement gathering through development and deployment, ensured that the project met both its technical and business goals. What stood out most was Anosh's ability to translate complex technical challenges into structured, thoughtful solutions, all while supporting and mentoring team members. He has a rare balance of hands-on engineering skills and leadership maturity, making him a key asset in any high-performing team. I highly recommend Anosh for any role that requires strong technical leadership, reliability, and collaborative spirit."
 
     - name: "Colin Gray"
-      title: "Director, AI & Foundations Engineering — Disney Ad Platforms"
+      title: "Director, AI & Foundations Engineering, Disney Ad Platforms"
       relationship: "Managed Anosh directly at Disney ABC · June 2025"
       quote: "I had the opportunity to manage Anosh during our time at Disney ABC, where he was a strong contributor to several key projects. He consistently brought a thoughtful, solutions-oriented approach and played an important role on the team. Anosh is a capable full-stack engineer with a solid technical foundation and a collaborative mindset. I appreciated his work ethic and would be happy to work with him again in the future."
 
@@ -511,22 +471,22 @@ recommendations:
       quote: "I had the opportunity to work closely with Anosh on several key projects at Disney, where he served as the main technical lead. Anosh was actively involved in our daily scrums and played a pivotal role in leading the software development efforts, some of which he seamlessly handed off to me for further implementation. He consistently demonstrated strong technical expertise and was a pleasure to work with. Anosh regularly proposed meaningful improvements and collaborated effectively with QA, DevOps, and the architecture teams to ensure smooth project delivery. He's a quick learner, a true team player, and someone who brings a collaborative spirit to every project. I highly recommend Anosh for any role that requires technical leadership and cross-functional teamwork."
 
     - name: "Eddie Rodriguez"
-      title: "Manager, Software Engineering — Disney Streaming/Hulu"
+      title: "Manager, Software Engineering, Disney Streaming/Hulu"
       relationship: "Worked with Anosh at Disney ABC · July 2025"
       quote: "I had the pleasure of working with Anosh at Disney ABC, where he consistently impressed me with his breath of knowledge and his work ethic. Anosh is a team player, always ready to lend a hand and support colleagues. He picks up new concepts incredibly fast and consistently delivered high-quality code and solutions to interesting problems. Any team would be lucky to have Anosh."
 
     - name: "Grant Cahill"
-      title: "Director of Product — Activision"
+      title: "Director of Product, Activision"
       relationship: "Worked with Anosh on the same team · October 2018"
       quote: "Anosh is a talented engineer who is always willing to put in the extra effort to make things happen. When challenging problems arise, Anosh is able to look at that problem and come up with a creative solution when it appears there is no solution available. In fact, I can recall specific instances when I needed Anosh to develop and execute a unique solution to onboard users to our application that had never been done before at Disney and Anosh provided a solution that was immediately put into service. Additionally, Anosh is able to adapt to the needs of the team and provide support and direction as needed. It is this flexibility and ability to adapt that makes Anosh an extremely valuable developer on any team. Building on this flexibility, due to Anosh's calm and inviting demeanor, I could always rely on Anosh to help onboard new developers and trust that they would get up to speed quickly. I highly recommend Anosh for future technical leadership roles and look forward to crossing paths with him again in the future."
 
     - name: "Justin Pham"
-      title: "Senior Manager, Decision Rules PMCS — RBC"
+      title: "Senior Manager, Decision Rules PMCS, RBC"
       relationship: "Worked with Anosh on the same team at Ganz · November 2011"
       quote: "I had worked with Anosh as senior software developer on many projects at Ganz. He demonstrated excellent software design and coding skills, an eargeness to quickly learn and apply new methologies, frameworks and progamming languages. Anosh is an invaluable team player who is very knowledgable, creative and supportive. I would love working with Anosh again."
 
     - name: "Peter Halferty"
-      title: "Senior Portal Developer — York University"
+      title: "Senior Portal Developer, York University"
       relationship: "Worked with Anosh on the same team · May 2012"
       quote: "Anosh is a talented developer with an excellent focus on detail and ensuring the problem is properly understood."
 
@@ -546,7 +506,7 @@ recommendations:
       quote: "Anosh has the ability to adapt well to the ever changing technical environment, shifting priorities and constantly evolving requirements. He is conscientious and has the ability to work as part of a team and is willing and able to support his peers. This all makes him an essential and an important ingredient to any project team. Anosh seeks out responsibility and follows through with tasks to completion. I would work with Anosh again in a heartbeat."
 
     - name: "Bogdan Zinko"
-      title: "Senior eLearning Developer — GP Canada Co."
+      title: "Senior eLearning Developer, GP Canada Co."
       relationship: "Worked with Anosh at Ganz · November 2012"
       quote: "Anosh was one of the most dedicated developers while at Ganz. Working with him was great, he is an efficient, well informed, experienced developer."
 
@@ -590,11 +550,11 @@ contactPage:
   privacyNote: "Your message goes straight to my inbox. No newsletter, no list, no forwarding."
 
 # ---------------------------------------------------------------------------
-# CLOSING CTA — the band above the footer.
+# CLOSING CTA, the band above the footer.
 # ---------------------------------------------------------------------------
 closing:
   heading: "Hiring an AI Data Engineer?"
   body: >
-    18+ years of production data engineering, currently building GenAI data and backend
-    services at Intuit. Tell me about the role and I'll tell you if I'm the right person for it.
+    15+ years of production data engineering, currently building GenAI data and backend
+    services at HealthAI. Tell me about the role and I'll tell you if I'm the right person for it.
   ctaLabel: "Contact me"

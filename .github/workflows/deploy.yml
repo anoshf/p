@@ -8,7 +8,7 @@
 #   spx/     →  https://<username>.github.io/spx/      Backend & Software Developer
 #   gaf/     →  https://<username>.github.io/gaf/      Go (GoLang) & Backend Developer
 #   npx/     →  https://<username>.github.io/npx/      Node.js & Backend Developer
-#   acon/    →  https://<username>.github.io/p/consulting/  Latest consulting version
+#   _con/    →  https://<username>.github.io/p/consulting/  Latest consulting version
 #   root/index.html  →  https://<username>.github.io/
 #
 # One-time setup in the repository:
@@ -73,12 +73,12 @@ jobs:
           VITE_RECAPTCHA_SITE_KEY: ${{ vars.VITE_RECAPTCHA_SITE_KEY }}
         run: |
           set -euo pipefail
-          npm ci --prefix acon
-          npm run build --prefix acon
+          npm ci --prefix _con
+          npm run build --prefix _con
 
           latest_page="$(
-            for page in acon/dist/v*/index.html; do
-              version="${page#acon/dist/}"
+            for page in _con/dist/v*/index.html; do
+              version="${page#_con/dist/}"
               version="${version%/index.html}"
               if [[ -f "$page" && "$version" =~ ^v[1-9][0-9]*$ ]]; then
                 printf '%s\n' "$page"
@@ -86,12 +86,12 @@ jobs:
             done | sort -V | tail -n 1
           )"
           if [[ -z "$latest_page" ]]; then
-            echo "::error::No numbered consulting build found in acon/dist"
+            echo "::error::No numbered consulting build found in _con/dist"
             exit 1
           fi
 
           mkdir -p _site/consulting
-          cp -R acon/dist/. _site/consulting/
+          cp -R _con/dist/. _site/consulting/
           # The landing page moves up one directory. Rebase its HTML asset URLs.
           sed -E 's#((src|href)=")\.\./#\1./#g' "$latest_page" > _site/consulting/index.html
           echo "Published $latest_page as consulting/index.html"
